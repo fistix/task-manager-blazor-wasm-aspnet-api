@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "NId7rhDgBvY=",
+  "success": true,
+  "projectFilePath": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/Core/Core.csproj",
+  "expectedPackageFiles": [
+    "/Users/farrukhhameed/.nuget/packages/automapper/10.1.1/automapper.10.1.1.nupkg.sha512",
+    "/Users/farrukhhameed/.nuget/packages/fluentvalidation/9.4.0/fluentvalidation.9.4.0.nupkg.sha512",
+    "/Users/farrukhhameed/.nuget/packages/mediatr/9.0.0/mediatr.9.0.0.nupkg.sha512",
+    "/Users/farrukhhameed/.nuget/packages/microsoft.csharp/4.7.0/microsoft.csharp.4.7.0.nupkg.sha512",
+    "/Users/farrukhhameed/.nuget/packages/newtonsoft.json/12.0.3/newtonsoft.json.12.0.3.nupkg.sha512",
+    "/Users/farrukhhameed/.nuget/packages/system.reflection.emit/4.7.0/system.reflection.emit.4.7.0.nupkg.sha512"
+  ],
+  "logs": []
+}

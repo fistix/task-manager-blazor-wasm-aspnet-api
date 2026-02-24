@@ -1,0 +1,314 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/ServiceLayer/ServiceLayer.csproj": {}
+  },
+  "projects": {
+    "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/Core/Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/Core/Core.csproj",
+        "projectName": "Core",
+        "projectPath": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/Core/Core.csproj",
+        "packagesPath": "/Users/farrukhhameed/.nuget/packages/",
+        "outputPath": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/farrukhhameed/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/ViewModel/ViewModel.csproj": {
+                "projectPath": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/ViewModel/ViewModel.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[10.1.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "NETStandard.Library": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.102/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/DataLayer/DataLayer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/DataLayer/DataLayer.csproj",
+        "projectName": "DataLayer",
+        "projectPath": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/DataLayer/DataLayer.csproj",
+        "packagesPath": "/Users/farrukhhameed/.nuget/packages/",
+        "outputPath": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/DataLayer/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/farrukhhameed/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/Core/Core.csproj": {
+                "projectPath": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/Core/Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Relational": {
+              "target": "Package",
+              "version": "[5.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[5.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "NETStandard.Library": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.102/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/ServiceLayer/ServiceLayer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/ServiceLayer/ServiceLayer.csproj",
+        "projectName": "ServiceLayer",
+        "projectPath": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/ServiceLayer/ServiceLayer.csproj",
+        "packagesPath": "/Users/farrukhhameed/.nuget/packages/",
+        "outputPath": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/ServiceLayer/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/farrukhhameed/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/Core/Core.csproj": {
+                "projectPath": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/Core/Core.csproj"
+              },
+              "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/DataLayer/DataLayer.csproj": {
+                "projectPath": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/DataLayer/DataLayer.csproj"
+              },
+              "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/ViewModel/ViewModel.csproj": {
+                "projectPath": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/ViewModel/ViewModel.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[10.1.1, )"
+            },
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[8.1.0, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "MediatR.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[8.1.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "NETStandard.Library": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.102/RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/ViewModel/ViewModel.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/ViewModel/ViewModel.csproj",
+        "projectName": "ViewModel",
+        "projectPath": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/ViewModel/ViewModel.csproj",
+        "packagesPath": "/Users/farrukhhameed/.nuget/packages/",
+        "outputPath": "/Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/ViewModel/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/farrukhhameed/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[9.4.0, )"
+            },
+            "MediatR": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[12.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "NETStandard.Library": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.102/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

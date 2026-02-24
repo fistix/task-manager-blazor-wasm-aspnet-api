@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = Fistix.TaskManager.Core
+build_property.ProjectDir = /Users/farrukhhameed/workspace/tech/dotnet/task-manager-blazor-wasm-aspnet-api/src/Core/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 
